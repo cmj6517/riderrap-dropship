@@ -52,9 +52,9 @@ RRDS_TAG=vercel RRDS_URL=https://riderrap-dropship.vercel.app/ python3 qa/riderr
 
 | 환경 | 결과 | 리포트 |
 |---|---|---|
-| 로컬 (HTTP 서버) | 대기 | `qa/riderrap-dropship/report-local.json` |
-| GitHub Pages | 대기 | `qa/riderrap-dropship/report-pages.json` |
-| Vercel | 대기 | `qa/riderrap-dropship/report-vercel.json` |
+| 로컬 (HTTP 서버) | **126/126 통과** | `qa/riderrap-dropship/report-local.json` |
+| GitHub Pages | **126/126 통과** | `qa/riderrap-dropship/report-pages.json` |
+| Vercel | **126/126 통과** | `qa/riderrap-dropship/report-vercel.json` |
 
 스크린샷: `qa/riderrap-dropship/shots-{local,pages,vercel}/`
 
